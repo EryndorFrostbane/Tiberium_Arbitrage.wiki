@@ -7,9 +7,13 @@ The system has as objective do arbitrage with three coins at same exchange, alth
 ### Example
 
 preco_par_1 = 2.6834 (XRP/USDT)
+
 preco_par_2 = 637.09 (BNB/USDT)
+
 preco_par_3 = 0.00417640 (XRP/BNB)
+
 taxa_total = 0.008 (all_fee)
 
 * **oportunidade**: 0.00417640 + (0.00417640 * 0.008)
+
 * **estrategia**: 2.6834 / 637.09
